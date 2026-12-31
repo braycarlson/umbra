@@ -1,0 +1,5 @@
+extend_select = ["TS022", "TS026"]
+parameter_exempt_types = ["Event.Code", "w32.WPARAM"]
+
+[extend-per-file-ignores]
+"src/platform/windows/win32.zig" = ["TS003", "TS025"]
